@@ -1,0 +1,10 @@
+# Ignore raw data
+data/
+
+# Ignore RDS files
+*.rds
+
+# Optional: ignore temporary R files or outputs
+*.Rhistory
+*.RData
+out/
