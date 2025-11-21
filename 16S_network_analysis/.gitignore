@@ -1,0 +1,32 @@
+# R session and history
+.Rhistory
+.RData
+.Rproj.user/
+
+# RDS and large output files
+*.rds
+*.RDS
+
+# CSV/TSV outputs
+*.csv
+*.tsv
+
+# Graph/Gephi files
+*.graphml
+*.gml
+
+# Figures and plots
+*.png
+*.pdf
+*.jpg
+*.jpeg
+*.tiff
+
+# Logs or temp files
+*.log
+*.tmp
+*.bak
+
+# OS-specific
+.DS_Store
+Thumbs.db
