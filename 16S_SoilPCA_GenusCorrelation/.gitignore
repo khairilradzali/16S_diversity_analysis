@@ -1,0 +1,17 @@
+# R temporary files
+.Rhistory
+.RData
+.Rproj.user
+
+# Output plots
+*.png
+*.pdf
+
+# CSV outputs (optional: keep if you want to version control)
+# *.csv
+
+# MacOS files
+.DS_Store
+
+# VSCode/IDE files
+.vscode/
