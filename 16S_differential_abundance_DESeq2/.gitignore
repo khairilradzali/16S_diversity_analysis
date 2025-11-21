@@ -1,0 +1,28 @@
+# R specific
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+
+# R Markdown / outputs
+*.html
+*.pdf
+*.docx
+
+# RDS / serialized objects
+*.rds
+
+# DESeq2 / phyloseq output folders
+out/
+DESeq2_by_niche/
+
+# Temporary files
+*.tmp
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# VSCode / IDE
+.vscode/
